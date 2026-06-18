@@ -51,6 +51,7 @@ class XaiProvider extends AbstractApiProvider
             }
         }
 
+        // phpcs:ignore WordPress.Security.EscapeOutput.ExceptionNotEscaped -- Internal exception message, never rendered as HTML output.
         throw new RuntimeException(
             'Unsupported model capabilities: ' . implode(', ', $capabilities)
         );

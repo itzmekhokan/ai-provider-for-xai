@@ -10,6 +10,10 @@
 
 declare(strict_types=1);
 
+if (!defined('ABSPATH')) {
+    exit; // Prevent direct file access.
+}
+
 spl_autoload_register(static function (string $class): void {
     $prefix = 'WordPress\\XaiAiProvider\\';
     $baseDir = __DIR__ . '/';

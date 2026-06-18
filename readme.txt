@@ -1,6 +1,6 @@
 === AI Provider for xAI ===
 
-Contributors: wordpressdotorg
+Contributors: khokansardar
 Requires at least: 6.9
 Tested up to: 7.0
 Requires PHP: 7.4

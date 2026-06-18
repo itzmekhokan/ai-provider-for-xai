@@ -39,8 +39,12 @@ Copy this directory into `wp-content/plugins/` and activate it alongside the Wor
 ### As a Composer package
 
 ```bash
-composer require wordpress/ai-provider-for-xai
+composer require khokansardar/ai-provider-for-xai
 ```
+
+## Author
+
+[Khokan Sardar](https://profiles.wordpress.org/khokansardar/)
 
 ## License
 
