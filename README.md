@@ -39,7 +39,7 @@ Copy this directory into `wp-content/plugins/` and activate it alongside the Wor
 ### As a Composer package
 
 ```bash
-composer require khokansardar/ai-provider-for-xai
+composer require itzmekhokan/ai-provider-for-xai
 ```
 
 ## Author

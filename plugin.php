@@ -2,7 +2,7 @@
 
 /**
  * Plugin Name: AI Provider for xAI
- * Plugin URI: https://github.com/khokansardar/ai-provider-for-xai
+ * Plugin URI: https://github.com/itzmekhokan/ai-provider-for-xai
  * Description: AI Provider for xAI (Grok) for the WordPress AI Client.
  * Requires at least: 6.9
  * Requires PHP: 7.4

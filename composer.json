@@ -1,5 +1,5 @@
 {
-    "name": "khokansardar/ai-provider-for-xai",
+    "name": "itzmekhokan/ai-provider-for-xai",
     "description": "AI Provider for xAI (Grok) for the PHP AI Client SDK. Works as both a Composer package and WordPress plugin.",
     "license": "GPL-2.0-or-later",
     "keywords": [
@@ -15,10 +15,10 @@
             "homepage": "https://profiles.wordpress.org/khokansardar/"
         }
     ],
-    "homepage": "https://github.com/khokansardar/ai-provider-for-xai",
+    "homepage": "https://github.com/itzmekhokan/ai-provider-for-xai",
     "support": {
-        "issues": "https://github.com/khokansardar/ai-provider-for-xai/issues",
-        "source": "https://github.com/khokansardar/ai-provider-for-xai"
+        "issues": "https://github.com/itzmekhokan/ai-provider-for-xai/issues",
+        "source": "https://github.com/itzmekhokan/ai-provider-for-xai"
     },
     "require": {
         "php": ">=7.4"
