@@ -33,6 +33,17 @@ No, this plugin requires the PHP AI Client (and a consuming AI feature plugin) t
 
 Create an API key in the [xAI console](https://console.x.ai/). The key is configured through the AI Client / Connectors interface, not in this plugin directly.
 
+== External services ==
+
+This plugin connects to the xAI API to provide text generation with xAI's Grok models. It is required for the plugin's core purpose: it registers xAI as a provider for the WordPress AI Client so that AI features can generate responses using Grok.
+
+The plugin sends a request to xAI's API (https://api.x.ai/v1) each time a consuming AI feature generates content through the xAI provider. Each request includes your xAI API key (for authentication) and the input you submit for generation — such as the prompt text, any chat messages, and any image input you provide for vision-capable models. No request is sent unless an AI feature actively triggers a generation, and no data is sent until you have configured an xAI API key. The plugin does not send any data on its own.
+
+This service is provided by xAI. Please review their terms and privacy policy:
+
+* Terms of Service: https://x.ai/legal/terms-of-service-enterprise
+* Privacy Policy: https://x.ai/legal/privacy-policy
+
 == Changelog ==
 
 = 1.0.0 =
